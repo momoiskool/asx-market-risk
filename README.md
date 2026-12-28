@@ -48,4 +48,4 @@ I expected machine learning to beat GARCH because it could learn from years of d
 
 Open `market_risk_var.ipynb` in Google Colab and choose **Runtime > Run all**. It takes a few minutes. Prices are downloaded again each time, so the machine learning results can move by a miss or so.
 
-Built with Python, pandas, arch, scikit-learn and matplotlib, as a learning project with guidance from an AI assistant (Claude). This is not financial advice.
+Built with Python, pandas, arch, scikit-learn and matplotlib, as a learning project. This is not financial advice.
